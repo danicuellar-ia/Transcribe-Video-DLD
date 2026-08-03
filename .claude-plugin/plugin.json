@@ -1,7 +1,7 @@
 {
   "name": "transcribir-video",
   "displayName": "Transcribir Video",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Transcribe y traduce al español videos de Instagram, TikTok, X/Twitter, Facebook y YouTube, con separación de voces opcional.",
   "author": {
     "name": "danicuellar-ia"
