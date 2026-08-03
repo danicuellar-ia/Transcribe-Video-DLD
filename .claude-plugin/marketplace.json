@@ -1,0 +1,18 @@
+{
+  "name": "danicuellar-ia",
+  "owner": {
+    "name": "danicuellar-ia"
+  },
+  "description": "Marketplace de plugins de danicuellar-ia",
+  "plugins": [
+    {
+      "name": "transcribir-video",
+      "source": "./",
+      "description": "Transcribe y traduce al español videos de Instagram, TikTok, X/Twitter, Facebook y YouTube, con separación de voces opcional.",
+      "version": "1.0.0",
+      "author": {
+        "name": "danicuellar-ia"
+      }
+    }
+  ]
+}
