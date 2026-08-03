@@ -5,7 +5,7 @@ Plugin de Claude Code que transcribe y traduce al español videos de Instagram, 
 ## Instalación
 
 ```
-claude plugin marketplace add danicuellar-ia/Danicuellar-ia
+claude plugin marketplace add danicuellar-ia/Transcribe-Video-DLD
 claude plugin install transcribir-video@danicuellar-ia
 ```
 
